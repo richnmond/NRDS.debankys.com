@@ -8,7 +8,7 @@ It also uses the direction API to provide route from user's location to the hosp
 
 ## Authors
 
-- [@esthercate](https://www.github.com/esthercate)
+- [@esthercate](https://www.github.com/Richdev)
 
 ## Setup & Installation
 
@@ -29,7 +29,7 @@ It also uses the direction API to provide route from user's location to the hosp
 
 ## Support
 
-For support, email vuthi.esther@gmail.com
+For support, email richnessolarinoye132@gmail.com
 
 ## License
 
@@ -37,4 +37,4 @@ For support, email vuthi.esther@gmail.com
 
 ## 🔗 Live Link
 
-[Hospital Finder](https://esthercate.github.io/Hospital-Finder/)
+[Hospital Finder](https://Richnmond.github.io/Hospital-Finder/)
